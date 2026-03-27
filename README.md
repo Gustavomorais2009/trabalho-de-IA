@@ -1,1 +1,1 @@
-# trabalho-de-IA
+# TrAbAlHo-SoBrE-IA

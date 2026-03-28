@@ -4,86 +4,131 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="icon.png">
-    <title>O futuro da IA, está em suas mãos</title>
+    <title>BOP - Batalhão de Operações Policiais</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/190/190411.png">
 </head>
-<style>
-    body{
-    min-height:150vh;
-    }
-
-    ::-webkit-scrollbar 
-    {
-        width: 12px;
-    }
-
-    ::-webkit-scrollbar-track 
-    {
-        background: green;
-    }
-
-    ::-webkit-scrollbar-thumb 
-    {
-        background: #323683;
-        border-radius: 14px;
-    }
-
-    ::-webkit-scrollbar-thumb:hover 
-    {
-        opacity: .95;
-    }
-  </style>
 <body>
-    <div class="caixa-principal">
-        <br>
-        <h1>RasinformaticA</h1>
-        <br>
-        <h2>Você decide o futuro da IA</h2>
-        <div class="caixa-perguntas"></div>
-        <div class="caixa-alternativas"></div>
-        <div class="caixa-resultado">
-            <p class="texto-resultado"></p>
-        </div>
-        <br>
-        
-        <div class="relogio">
-            <div>
-                <span id="horas">00</span>
-                <span class="tempo">Horas</span>
+    <div class="container">
+        <!-- Cabeçalho -->
+        <header class="header">
+            <div class="logo-container">
+                <img src="https://cdn-icons-png.flaticon.com/512/2990/2990482.png" alt="Logo BOP" class="logo">
+                <h1>BOP - POLÍCIA MILITAR</h1>
             </div>
-    
-            <div>
-                <span id="minutos">00</span>
-                <span class="tempo">Minutos</span>
-            </div>
-    
-            <div>
-                <span id="segundos">00</span>
-                <span class="tempo">Segundos</span>
+            <p class="slogan">"Força, Honra e Disciplina"</p>
+        </header>
+
+        <!-- Banner Principal -->
+        <div class="banner">
+            <div class="banner-content">
+                <h2>Batalhão de Operações Policiais Especiais</h2>
+                <p>Unidade de elite pronta para as mais altas missões</p>
             </div>
         </div>
-        <section>
-            <footer>
-                <a href="https://github.com/professor-rafael" target="_blank" rel="noopener noreferrer">
-                    <img src="github.png"></img>
-                    <p>Github</p>
-                </a>
-                <a href="https://www.youtube.com/channel/UCBRq6fO_-P6yPOVbC0yZVmQ" target="_blank" rel="noopener noreferrer">
-                    <img src="youtube.png"></img>
-                    <p>Youtube</p>
-                    <a href="https://api.whatsapp.com/send?phone=5543996561825" target="_blank" rel="noopener noreferrer">
-                    <img src="Whatsapp.png"></img>
-                    <p>Whatsapp</p>
-                    </a>
-                    <a href="https://www.deepseek.com/">
-                        <img src="deepseek-color.png"></img>
-                        <p>Deepseek</p>
-                    </a>
-                </a>
-            </footer>
+
+        <!-- Sobre o BOP -->
+        <section class="sobre">
+            <h2>Sobre o BOP</h2>
+            <div class="sobre-content">
+                <div class="sobre-texto">
+                    <p>O Batalhão de Operações Policiais Especiais (BOP) é a unidade de elite da Polícia Militar, especializada em situações de alto risco, resgate de reféns, combate ao terrorismo e operações especiais.</p>
+                    <p>Fundado em 1988, o BOP atua nas situações mais críticas, onde a precisão, treinamento e coragem são fundamentais para o sucesso da missão.</p>
+                    <p><strong>Principais missões:</strong> Combate ao tráfico, resgate de reféns, segurança de autoridades, patrulhamento tático e operações em áreas de risco.</p>
+                </div>
+                <div class="sobre-imagem">
+                    <img src="https://media.istockphoto.com/id/1281955402/pt/foto/swat-team-aiming-guns.jpg" alt="Equipe BOP em operação">
+                </div>
+            </div>
         </section>
+
+        <!-- Missões Especiais -->
+        <section class="missoes">
+            <h2>Missões Especiais</h2>
+            <div class="cards">
+                <div class="card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3114/3114829.png" alt="Resgate">
+                    <h3>Resgate de Reféns</h3>
+                    <p>Operações de alta precisão para salvar vidas em situações de sequestro.</p>
+                </div>
+                <div class="card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2818/2818690.png" alt="Combate">
+                    <h3>Combate ao Tráfico</h3>
+                    <p>Ações estratégicas contra organizações criminosas.</p>
+                </div>
+                <div class="card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/755/755106.png" alt="Segurança">
+                    <h3>Proteção VIP</h3>
+                    <p>Escolta e segurança de autoridades em situações de risco.</p>
+                </div>
+                <div class="card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png" alt="Treinamento">
+                    <h3>Treinamento Especializado</h3>
+                    <p>Preparação contínua para enfrentar os mais diversos cenários.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Interativo -->
+        <section class="quiz-section">
+            <h2>Teste seus Conhecimentos</h2>
+            <p class="quiz-subtitle">Você sabe tudo sobre o BOP? Responda as perguntas abaixo!</p>
+            
+            <div class="quiz-container">
+                <div class="quiz-pergunta">
+                    <h3 id="pergunta-texto">Carregando pergunta...</h3>
+                </div>
+                <div class="quiz-alternativas" id="alternativas-container">
+                    <!-- Alternativas serão inseridas aqui -->
+                </div>
+                <div class="quiz-resultado" id="resultado-container" style="display: none;">
+                    <div class="resultado-content">
+                        <h3>Resultado Final</h3>
+                        <p id="resultado-texto"></p>
+                        <button class="btn-reiniciar" onclick="reiniciarQuiz()">Tentar Novamente</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeria de Imagens -->
+        <section class="galeria">
+            <h2>Galeria de Operações</h2>
+            <div class="galeria-grid">
+                <div class="galeria-item">
+                    <img src="https://media.istockphoto.com/id/1319400394/pt/foto/heavily-armed-swat-police-officers-in-military-uniform-stand-back-to-back-with-weapon.jpg" alt="Operação BOP 1">
+                </div>
+                <div class="galeria-item">
+                    <img src="https://media.istockphoto.com/id/1412293587/pt/foto/swat-team-in-the-street.jpg" alt="Operação BOP 2">
+                </div>
+                <div class="galeria-item">
+                    <img src="https://media.istockphoto.com/id/1336808261/pt/foto/tactical-police-special-forces.jpg" alt="Operação BOP 3">
+                </div>
+                <div class="galeria-item">
+                    <img src="https://media.istockphoto.com/id/1297315460/pt/foto/swat-team-in-the-street.jpg" alt="Operação BOP 4">
+                </div>
+            </div>
+        </section>
+
+        <!-- Rodapé -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>© 2024 BOP - Batalhão de Operações Policiais Especiais</p>
+                <p>Honra ao servir, coragem ao proteger</p>
+                <div class="social-links">
+                    <a href="#" target="_blank">
+                        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+                    </a>
+                    <a href="#" target="_blank">
+                        <img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram">
+                    </a>
+                    <a href="#" target="_blank">
+                        <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter">
+                    </a>
+                </div>
+            </div>
+        </footer>
     </div>
-    
+
+    <script src="script.js"></script>
 </body>
-<script src="script.js"></script>
 </html>
